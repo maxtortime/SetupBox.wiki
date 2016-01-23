@@ -1,6 +1,6 @@
 Welcome to the SetupBox wiki!
 
-master branch maintainer : maxtortime@gmail.com
+master branch maintainer : Taehwan Kim(maxtortime@gmail.com)
 
 If you want to study? Please go to [[Bookmark|Bookmarks]].
 
