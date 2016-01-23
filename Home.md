@@ -6,7 +6,9 @@ SetupBox 위키에 오신걸 환영합니다.
 
 ## AUTHOR
 Taehwan Kim(maxtortime@gmail.com)
+
 Jafffy(jainsoer@gmail.com)
+
 Jungmo (please input your email address)
 
 ## If you want to study?
