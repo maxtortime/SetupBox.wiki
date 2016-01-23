@@ -10,7 +10,7 @@ Taehwan Kim(maxtortime@gmail.com)
 ## If you want to study?
 Please go to [[Bookmark|Bookmarks]].
 
-## If you want to see our [[Work proceeding| Work proceeding]]? Please click left link.
+## If you want to see our [[Work proceeding| Work proceeding]]? 
 
 ## If you contribute to our project?
 Please go to [[here|Contribution guide]]
