@@ -1,7 +1,18 @@
 Welcome to the SetupBox wiki!
+SetupBox 위키에 오신걸 환영합니다.
 
-master branch maintainer : Taehwan Kim(maxtortime@gmail.com)
+문서의 목차 제목은 H2를 사용해주세요. ('##'을 앞에 붙일 것)
+나머지는 편집자의 재량에 맡깁니다.
 
-If you want to study? Please go to [[Bookmark|Bookmarks]].
+## master branch maintainer
+Taehwan Kim(maxtortime@gmail.com)
 
-If you want to see our [[Work proceeding| Work proceeding]]? Please click left link.
+## If you want to study?
+Please go to [[Bookmark|Bookmarks]].
+
+## If you want to see our [[Work proceeding| Work proceeding]]? Please click left link.
+
+## If you contribute to our project?
+Please go to [[here|Contribution guide]]
+
+Thanks.
