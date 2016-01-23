@@ -1,5 +1,4 @@
-# WORK PROCEEDING OF SETUPBOX
-Please divide each day by **'h1'** tag(ATTACH '#' TO FRONT OF DAY).
+프로젝트 회의록입니다.
 
 ## 1/23
 * 현재 service로서의 우리 서비스를 core module을 제공하는 라이브러리 형태로 전환하자.
