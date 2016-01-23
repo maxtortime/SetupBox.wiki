@@ -9,7 +9,7 @@ Taehwan Kim(maxtortime@gmail.com)
 
 Jafffy(jainsoer@gmail.com)
 
-Jungmo (please input your email address)
+Jungmo (ajm100@ajou.ac.kr)
 
 ## If you want to study?
 Please go to [[Bookmark|Bookmarks]].
