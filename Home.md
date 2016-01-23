@@ -1,4 +1,4 @@
-Welcome to the SetupBox wiki!
+## Welcome to the SetupBox wiki!
 SetupBox 위키에 오신걸 환영합니다.
 
 문서의 목차 제목은 H2를 사용해주세요. ('##'을 앞에 붙일 것)
