@@ -5,11 +5,12 @@ SetupBox 위키에 오신걸 환영합니다.
 나머지는 편집자의 재량에 맡깁니다.
 
 ## AUTHOR
-Taehwan Kim(maxtortime@gmail.com)
+Jungmo Ahn <ajm100@ajou.ac.kr>
 
-Jafffy(jainsoer@gmail.com)
+Taehwan Kim <maxtortime@gmail.com>
 
-Jungmo (ajm100@ajou.ac.kr)
+Jaewon Choi <jainsoer@gmail.com>
+
 
 ## If you want to study?
 Please go to [[Bookmark|Bookmarks]].
