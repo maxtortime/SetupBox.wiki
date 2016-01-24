@@ -5,20 +5,13 @@ SetupBox 위키에 오신걸 환영합니다.
 문서의 목차 제목은 H2를 사용해주세요. ('##'을 앞에 붙일 것)
 나머지는 편집자의 재량에 맡깁니다.
 
-## AUTHOR
-Jungmo Ahn <ajm100@ajou.ac.kr>
+## 프로젝트에 기여하시려면?
+[[Contribution guide]]를 읽어주세요!
 
-Taehwan Kim <maxtortime@gmail.com>
+## 공부를 하고 싶다면?
+[[Bookmarks]]로 가시면 링크가 있습니다. 자신이 아는 정보를 추가하셔도 됩니다!
 
-Jaewon Choi <jainsoer@gmail.com>
+## 회의록을 보시려면?
+[[Work proceeding]] 을 참고하세요.
 
-
-## If you want to study?
-Please go to [[Bookmark|Bookmarks]].
-
-## If you want to see our [[Work proceeding| Work proceeding]]? 
-
-## If you contribute to our project?
-Please go to [[here|Contribution guide]]
-
-Thanks.
+감사합니다.
