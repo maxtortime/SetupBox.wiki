@@ -1,1 +1,1 @@
-This wiki and its content is copyright of SetupBox - © SetupBox 2016. All rights reserved.
+This wiki and its content is copyright of Taehwan Kim- © SetupBox 2016. All rights reserved.
