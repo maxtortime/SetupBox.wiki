@@ -8,8 +8,11 @@ libtoolize --force --copy && \
  -> glibtoolize --force --copy && \ 로 수정
 
 bootstrap 실행
+
 configuration 실행
+
 make 실행
+
 sudo mkaeinstall 실행
 
 성공적으로 설치가 완료되었다면,
