@@ -5,6 +5,7 @@ tar -xvf Unit-2.1-3.tar.bz2
 vim bootstrap
 
 libtoolize --force --copy && \
+
  -> glibtoolize --force --copy && \ 로 수정
 
 bootstrap 실행
