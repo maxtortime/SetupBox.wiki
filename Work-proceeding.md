@@ -26,6 +26,8 @@ Wiki 작성에는 @maxtortime이 권한을 갖습니다.
 
 README, Contribution Guide, Installation Guide 모두 시켜주세요.
 
+Milestone의 경우 @jafffy가 만들테니, 요청 주세요.
+
 ### 설계
 * 목표 : VCS 기반 서비스를 만들기 위한 API 모음
 * 기능들
