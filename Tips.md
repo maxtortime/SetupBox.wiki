@@ -18,3 +18,9 @@ sudo make install 실행
 
 성공적으로 설치가 완료되었다면,
 예제코드 - (http://cunit.sourceforge.net/example.html) 컴파일
+
+## Git 자주 쓰는 명령어
+[[GitProBook|https://git-scm.com/book/ko/v2]] - 빛과 소금같은 책이니 많이 읽읍시다.
+```sh
+$ git branch -r # remote 브랜치를 볼 수 있음.
+```
