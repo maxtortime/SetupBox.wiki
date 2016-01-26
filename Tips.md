@@ -1,6 +1,6 @@
 ## [[CUnit|http://cunit.sourceforge.net/documentation.html]] 설치 및 테스트
 위 링크에서 코드 다운로드 및 문서 확인 가능함.
-```sh
+```shell
 $ tar -xvf Unit-2.1-3.tar.bz2
 $ vim bootstrap
 $ glibtoolize --force --copy
