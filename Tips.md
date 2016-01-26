@@ -13,7 +13,11 @@ $ sudo make install
 
 ## Git 자주 쓰는 명령어
 [[Git Pro Book|https://git-scm.com/book/ko/v2]] - 빛과 소금같은 책이니 많이 읽읍시다.
+저도 자주 까먹으므로 생각날 때마다 여기에 올립니다. 다른 분들도 동참하시면 좋아요.
 ```sh
-$ git branch -r # remote 브랜치를 볼 수 있음.
-$ git config --global alias.log2 'log -2 --oneline' # 이런 식으로 긴 명령을 적은 타이핑으로 쓸 수 있음'
+# remote 브랜치를 볼 수 있음.
+$ git branch -r 
+
+# 이런 식으로 긴 명령을 적은 타이핑으로 쓸 수 있음'
+$ git config --global alias.log2 'log -2 --oneline'
 ```
