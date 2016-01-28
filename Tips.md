@@ -21,4 +21,7 @@ $ git branch -r
 
 # 이런 식으로 긴 명령을 적은 타이핑으로 쓸 수 있음'
 $ git config --global alias.log2 'log -2 --oneline'
+
+# 우분투를 깔면 git 기본 편집기가 nano인데 vim 으로 바꾸는 법
+$ git config --global core.editor vim
 ```
