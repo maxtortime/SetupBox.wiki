@@ -1,5 +1,11 @@
 프로젝트 회의록입니다.
 
+## 2/1
+### 다음 주 목표
+재원 : 기본 API의 기능 구현
+정모 : 기본 API를 이용하여 Demo application 작성하기
+태환 : libsvn_diff 이용해서 diff 뜨는 예제 만들어 오기
+
 ## 1/24
 ### 프로젝트 운영
 * 공통 사항(issues, PR, Version control...)
