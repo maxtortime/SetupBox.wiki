@@ -25,3 +25,6 @@ $ git config --global alias.log2 'log -2 --oneline'
 # 우분투를 깔면 git 기본 편집기가 nano인데 vim 으로 바꾸는 법
 $ git config --global core.editor vim
 ```
+
+## [[How do you attach a new pull request to an existing issue on github?|http://stackoverflow.com/questions/4528869/how-do-you-attach-a-new-pull-request-to-an-existing-issue-on-github]]
+https://github.com/github/hub 를 이용해서 git과 github를 좀더 잘 연동해서 쓸 수 있는 것 같네요.
