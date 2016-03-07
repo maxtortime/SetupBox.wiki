@@ -1,0 +1,8 @@
+http://azmind.com/2015/04/19/bootstrap-login-forms/
+LICENSE:
+
+You can use these login form templates in personal and commercial projects, but you can’t sell or distribute them directly, “as is”. If you plan to use them, a link to this page or any form of spreading the word will be much appreciated.
+
+https://github.com/teambox/Free-file-icons (MIT)
+
+https://github.com/vmi356/filemanager (no license, summer.is.gone@gmail.com)
