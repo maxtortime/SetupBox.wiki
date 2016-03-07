@@ -1,3 +1,6 @@
+## Web
+Bootstrap, jquery, jqueryContextMenu, flask...
+
 http://azmind.com/2015/04/19/bootstrap-login-forms/
 LICENSE:
 
@@ -6,3 +9,5 @@ You can use these login form templates in personal and commercial projects, but 
 https://github.com/teambox/Free-file-icons (MIT)
 
 https://github.com/vmi356/filemanager (no license, summer.is.gone@gmail.com)
+
+## 나머지도 정리 바람
