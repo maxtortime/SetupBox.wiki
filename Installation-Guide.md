@@ -16,10 +16,10 @@ echo "install requirements..."
 sudo pip install -q -r requirements.txt
 
 #make database for user
-python db.py db create_db
-python db.py db init
-python db.py db migrate
-python db.py db upgrade
+python setupbox/web_server/db.py db create_db
+python setupbox/web_server/db.py db init
+python setupbox/web_server/db.py db migrate
+python setupbox/web_server/db.py db upgrade
 
 #bower install
 cd setupbox/web_server
@@ -29,4 +29,3 @@ cd $pwd
 #run server
 nohup venv/bin/python setupbox/web_server/__init__.py > /dev/null &
 ```
-
