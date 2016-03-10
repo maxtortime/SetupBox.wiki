@@ -10,6 +10,6 @@ You can use these login form templates in personal and commercial projects, but 
 
 https://github.com/teambox/Free-file-icons (MIT)
 
-https://github.com/vmi356/filemanager (no license, summer.is.gone@gmail.com)
+https://github.com/vmi356/filemanager (BSD) - 이메일 보내서 확인함
 
 ## 나머지도 정리 바람
