@@ -23,7 +23,7 @@ $ source venv/bin/activate
 #bower install
 (venv) cd setupbox/web_server
 (venv) bower install
-cd ../..
+(venv) cd ../..
 
 #run server
 (venv) nohup venv/bin/python setupbox/web_server/runserver.py > /dev/null &
