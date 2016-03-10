@@ -8,24 +8,23 @@ $ ./server_install.sh # (superuser 권한이 필요한 작업이 있습니다. (
 현재 폴더에서 아래를 진행합니다.
 
 ```sh
-echo "activate venv..."
-source venv/bin/activate
+#activate venv...
+$ source venv/bin/activate
 
-#install requierments
-echo "install requirements..."
-sudo pip install -q -r requirements.txt
+#install requirements
+(venv) sudo pip install -r requirements.txt
 
 #make database for user
-python setupbox/web_server/db.py db create_db
-python setupbox/web_server/db.py db init
-python setupbox/web_server/db.py db migrate
-python setupbox/web_server/db.py db upgrade
+(venv) python setupbox/web_server/db.py create_db
+(venv) python setupbox/web_server/db.py db init
+(venv) python setupbox/web_server/db.py db migrate
+(venv) python setupbox/web_server/db.py db upgrade
 
 #bower install
-cd setupbox/web_server
-bower --silent install
-cd $pwd
+(venv) cd setupbox/web_server
+(venv) bower install
+cd ../..
 
 #run server
-nohup venv/bin/python setupbox/web_server/__init__.py > /dev/null &
+(venv) nohup venv/bin/python setupbox/web_server/runserver.py > /dev/null &
 ```
