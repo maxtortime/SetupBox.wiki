@@ -1,8 +1,8 @@
-#server-side 설치를 위한 Guide
+#server-side 설치를 위한 Guide - for Redhat
 
 ```sh
 $ git clone https://github.com/maxtortime/SetupBox.git
-$ ./server_install.sh # (superuser 권한이 필요한 작업이 있습니다. (pip와 virtualenv 설치))
+$ ./server_install.sh # (superuser 권한이 필요한 작업이 있습니다. (svn, node.js, pip, virtualenv 설치))
 ```
 
 현재 폴더에서 아래를 진행합니다.
