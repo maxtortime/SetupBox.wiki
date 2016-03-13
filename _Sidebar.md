@@ -1,1 +1,2 @@
+# Guide
 [[Installation Guide]]
