@@ -19,6 +19,7 @@
  웹으로 클라이언트가 접속해서 Dropbox처럼 파일을 읽고 쓸 수 있는 기능을 만드는 것이 목적이었습니다. 하지만 그런 기능을 처음부터 개발하기는 역시 시간 상 힘들다고 생각하고 적절한 오픈소스로 된 구현을 많이 찾아보았습니다. 역시 많은 솔루션이 있었지만 바로 적용하는 데도 역시 어려움이 있었습니다. 왜냐하면 기본 개발 언어를 C와 Python으로 한 상황에서 다른 언어로 된 솔루션을 사용하기에는 비용이 너무 많이 들었습니다. 그러나 Python으로 된 솔루션들은 수가 적고 문서화가 잘 되어있지 않아 적용하기가 힘들었습니다. 결국 기능이 최소화 되어있고 어느 정도 구조를 잘 갖춘 오픈 소스 솔루션을 찾을 수 있었습니다. 이런 문제를 겪으면서 깨달은 점은 역시 개발 기간이 짧고 인원이 작을 수록 프로젝트에 사용될 솔루션도 작아야 한다는 점입니다. 솔루션이 클 수록 혼자서 분석해서 개선하는 시간이 많이 걸리므로 결국 개발 일정이 지연되는 것 같습니다.
 
 3. 기술
+
   ① Transaction 관리를 위한 자체 local VCS 제작
 
  Transaction 관리는 해결 문제에서 말씀드렸다시피 svn의 경우 local commit이 안되기 때문에, local commit은 자체적으로 만든 transaction manager가 하고, remote commit할 때에만 svn을 사용하는 것입니다. 전체적인 구조는 vcs, fs, dv, vcs_wrapper(svn_wrapper)입니다.  
@@ -33,7 +34,7 @@ vcs_wrapper - vcs wrapper는 svn wrapper처럼 단순한 operation을 하도록 
 
   ② Web backend - 웹 서버 구축을 위해서 [flask](http://flask.pocoo.org )를 이용했습니다. flask는 무척 작고 간단하면서도 무척 쉽게 웹 서버를 만들 수 있고 또한 파이썬으로 개발할 수 있어서 선택했습니다. 서버의 구조는 크게 사용자 인증과 파일 관리 부분으로 나눌 수 있습니다. 사용자 인증을 위해서 flask-security라는 flask 확장 기능을 이용했습니다. flask-security는 로그인/아웃, 회원가입, 비밀번호 관리, 이메일 인증 및 송수신 등을 담당합니다. 비밀번호 암호화는 bcrypt를 이용하며 사용자 정보를 담은 테이블은 sqlite3를 이용해 관리합니다.  파일 관리를 위해 flask 및 파이썬으로 개발된 [simple file manager using flask](https://github.com/vmi356/filemanager)를 이용했습니다. 파일을 정의하는 클래스와 업로드, 검색, 디렉토리 만들기가 구현되어 있습니다. 이미 구현된 기능의 버그를 고치고 파일 삭제 및 이름 바꾸기 기능을 새로 구현했습니다. 그리고 파일 크기와 수정된 날짜를 표시할 수 있도록 기반 클래스를 고쳤습니다.
 
-③ Web frontend - 위 프로젝트의 기본적인 탐색기 구조를 많이 수정했습니다. 기존에는 파일과 폴더를 구분해서 표시했지만 SetupBox는 표 형태로 구조를 바꾸어 파일 타입, 이름, 크기, 수정된 날짜를 표시할 수 있게 개선했습니다. 그리고 jquery-contextmenu라는 라이브러리를 사용해서 콘텍스트 메뉴를 이용해 파일 삭제 및 이름 바꾸기를 할 수 있도록 했습니다. 반응형 웹을 쉽게 구현하기 위해 Bootstrap을 기반으로 했습니다. 각종 업로드 및 디렉토리 추가를 위해 사용자에게 입력을 받기 위해 나오는 폼을 모두 bootstrap modal로 구현했습니다. 로그인, 로그아웃 등 각종 인증을 위해 필요한 폼 그리고 기본적인 css는 모두 [boot strap login form](http://azmind.com/2015/04/19/bootstrap-login-forms/) 를 기반으로 수정했습니다. 파일에 대응하는 아이콘은 [Free file icons](https://github.com/teambox/Free-file-icons) 을 사용했습니다. 업로드, 다운로드 아이콘은 Google material design 아이콘을 사용했고 프로필 사진을 위해 Gravatar를 적용했습니다.
+  ③ Web frontend - 위 프로젝트의 기본적인 탐색기 구조를 많이 수정했습니다. 기존에는 파일과 폴더를 구분해서 표시했지만 SetupBox는 표 형태로 구조를 바꾸어 파일 타입, 이름, 크기, 수정된 날짜를 표시할 수 있게 개선했습니다. 그리고 jquery-contextmenu라는 라이브러리를 사용해서 콘텍스트 메뉴를 이용해 파일 삭제 및 이름 바꾸기를 할 수 있도록 했습니다. 반응형 웹을 쉽게 구현하기 위해 Bootstrap을 기반으로 했습니다. 각종 업로드 및 디렉토리 추가를 위해 사용자에게 입력을 받기 위해 나오는 폼을 모두 bootstrap modal로 구현했습니다. 로그인, 로그아웃 등 각종 인증을 위해 필요한 폼 그리고 기본적인 css는 모두 [boot strap login form](http://azmind.com/2015/04/19/bootstrap-login-forms/) 를 기반으로 수정했습니다. 파일에 대응하는 아이콘은 [Free file icons](https://github.com/teambox/Free-file-icons) 을 사용했습니다. 업로드, 다운로드 아이콘은 Google material design 아이콘을 사용했고 프로필 사진을 위해 Gravatar를 적용했습니다.
 
 4. 홍보 방법
 
