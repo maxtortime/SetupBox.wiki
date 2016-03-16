@@ -9,11 +9,6 @@ nginx나 httpd에 대한 설정은 하지 않았으므로 사용하고 싶으신
 ```sh
 $ git clone https://github.com/maxtortime/SetupBox.git
 $ ./server_install.sh # (superuser 권한이 필요한 작업이 있습니다. (npm, pip, virtualenv 설치))
-```
-
-## Normal way
-```sh
-$ git clone https://github.com/maxtortime/SetupBox.git
 $ virtualenv venv
 $ . venv/bin/activate
 $ pip install -r requirements.txt
