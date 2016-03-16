@@ -5,7 +5,6 @@ $ pip install setupbox
 
 # Web Server Installation Guide
 nginx나 httpd에 대한 설정은 하지 않았으므로 사용하고 싶으신 웹서버를 쓰시면 됩니다.
-## Fast way
 ```sh
 $ git clone https://github.com/maxtortime/SetupBox.git
 $ ./server_install.sh # (superuser 권한이 필요한 작업이 있습니다. (npm, pip, virtualenv 설치))
