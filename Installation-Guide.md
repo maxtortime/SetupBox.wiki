@@ -10,7 +10,7 @@ Mac OS X용 서버설치는 $ ./install_server_rhel.sh 가 아닌 $ ./install_se
 
 ```sh
 $ git clone https://github.com/maxtortime/SetupBox.git
-$ ./install_server_rhel.sh # (superuser 권한이 필요한 작업이 있습니다. (npm, pip, virtualenv 설치))
+$ ./install_server_rhel.sh <repository name> # (superuser 권한이 필요한 작업이 있습니다. (npm, pip, virtualenv 설치))
 $ virtualenv venv
 $ . venv/bin/activate
 $ pip install -r requirements.txt
